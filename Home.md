@@ -1,2 +1,2 @@
 Traffic Light Controller
-[Verilog Report.docx](https://github.com/Shabab6768/Verilog/files/10149802/Verilog.Report.docx)
+[Verilog Report.pdf](https://github.com/Shabab6768/Verilog/files/10149804/Verilog.Report.pdf)
